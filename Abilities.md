@@ -1,5 +1,7 @@
 Several mobs in Identity have special abilities that can be used by pressing the "R" key. These abilities have effects that range from utility to damage and have varying cooldowns depending on their potency.
 
+To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entity IDs can be mapped to integers representing their ability cooldown in ticks.
+
 ***
 
 ### Ghast
